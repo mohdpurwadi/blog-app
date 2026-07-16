@@ -1,6 +1,3 @@
-Berikut adalah file `README.md` yang lengkap dan profesional untuk project blog Anda. Anda bisa menyimpannya di folder utama project dengan nama `README.md`.
-
-```markdown
 # 📝 Blog Modern - PHP Native CRUD
 
 Aplikasi Blog modern yang dibangun menggunakan **PHP Native (Tanpa Framework)**. Aplikasi ini dilengkapi dengan sistem autentikasi (Login & Register), manajemen artikel (CRUD), keamanan tingkat lanjut, serta antarmuka (UI) yang responsif dan modern menggunakan CSS murni.
@@ -144,4 +141,3 @@ Proyek ini bersifat open-source dan bebas digunakan untuk tujuan pembelajaran ma
 ---
 
 Dibuat dengan ❤️ menggunakan PHP Native.
-```
