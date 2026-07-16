@@ -19,7 +19,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; <?= date('Y') ?> <?= APP_NAME ?>. Dibuat dengan PHP Native.</p>
+                <p>&copy; <?= date('Y') ?> <?= APP_NAME ?>. Dibuat dengan PHP Native oleh <a href="https://mohdppurwadi.eu.org/" target="_blank">Mohd Purwadi</a>.</p>
             </div>
         </div>
     </footer>
